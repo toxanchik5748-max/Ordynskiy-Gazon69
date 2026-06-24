@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { z } from 'zod';
-import { sendApplicationEmail } from '@/lib/mailer';
+import { sendApplicationEmail } from '../../../lib/mailer';
+
 
 // Схема валидации данных формы
 const applicationSchema = z.object({
